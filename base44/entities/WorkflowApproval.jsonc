@@ -1,0 +1,85 @@
+{
+  "name": "WorkflowApproval",
+  "type": "object",
+  "properties": {
+    "request_number": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "budget_supplement",
+        "budget_transfer",
+        "consolidation_posting",
+        "user_access_request",
+        "journal_entry",
+        "cost_center_change"
+      ],
+      "default": "budget_supplement"
+    },
+    "related_entity_id": {
+      "type": "string"
+    },
+    "amount": {
+      "type": "number"
+    },
+    "currency": {
+      "type": "string",
+      "default": "USD"
+    },
+    "requested_by": {
+      "type": "string"
+    },
+    "requested_by_name": {
+      "type": "string"
+    },
+    "current_approver": {
+      "type": "string",
+      "description": "User id currently responsible"
+    },
+    "current_approver_name": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "approved",
+        "rejected",
+        "withdrawn",
+        "delegated"
+      ],
+      "default": "pending"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ],
+      "default": "medium"
+    },
+    "submitted_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "decision_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "comments": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "request_number",
+    "title",
+    "type",
+    "requested_by"
+  ]
+}

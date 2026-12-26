@@ -1,0 +1,91 @@
+{
+  "name": "StoreScorecard",
+  "type": "object",
+  "properties": {
+    "store_code": {
+      "type": "string"
+    },
+    "store_name": {
+      "type": "string"
+    },
+    "region": {
+      "type": "string",
+      "enum": [
+        "North",
+        "South",
+        "East",
+        "West",
+        "Central"
+      ],
+      "default": "Central"
+    },
+    "period": {
+      "type": "string",
+      "description": "Fiscal month e.g. 2026-07"
+    },
+    "sales_amount": {
+      "type": "number",
+      "default": 0
+    },
+    "sales_target": {
+      "type": "number",
+      "default": 0
+    },
+    "transaction_count": {
+      "type": "number",
+      "default": 0
+    },
+    "footfall": {
+      "type": "number",
+      "default": 0
+    },
+    "avg_basket_size": {
+      "type": "number",
+      "default": 0
+    },
+    "conversion_rate": {
+      "type": "number",
+      "description": "Percentage 0-100",
+      "default": 0
+    },
+    "labor_cost": {
+      "type": "number",
+      "default": 0
+    },
+    "shrinkage_pct": {
+      "type": "number",
+      "description": "Inventory shrinkage percentage",
+      "default": 0
+    },
+    "inventory_turns": {
+      "type": "number",
+      "default": 0
+    },
+    "nps_score": {
+      "type": "number",
+      "description": "Net Promoter Score -100..100",
+      "default": 0
+    },
+    "currency": {
+      "type": "string",
+      "default": "AED"
+    },
+    "manager": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "reviewed",
+        "closed"
+      ],
+      "default": "open"
+    }
+  },
+  "required": [
+    "store_code",
+    "store_name",
+    "period"
+  ]
+}

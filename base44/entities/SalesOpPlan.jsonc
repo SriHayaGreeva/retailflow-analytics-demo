@@ -1,0 +1,90 @@
+{
+  "name": "SalesOpPlan",
+  "type": "object",
+  "properties": {
+    "plan_period": {
+      "type": "string",
+      "description": "Fiscal month e.g. 2026-07"
+    },
+    "store_code": {
+      "type": "string"
+    },
+    "store_name": {
+      "type": "string"
+    },
+    "region": {
+      "type": "string",
+      "enum": [
+        "North",
+        "South",
+        "East",
+        "West",
+        "Central"
+      ],
+      "default": "Central"
+    },
+    "product_category": {
+      "type": "string",
+      "description": "FMCG category"
+    },
+    "sales_forecast": {
+      "type": "number",
+      "description": "Forecasted sales units for the period",
+      "default": 0
+    },
+    "actual_sales": {
+      "type": "number",
+      "default": 0
+    },
+    "production_plan": {
+      "type": "number",
+      "description": "Planned production / replenishment units",
+      "default": 0
+    },
+    "inventory_target": {
+      "type": "number",
+      "default": 0
+    },
+    "unit_price": {
+      "type": "number",
+      "default": 0
+    },
+    "forecast_value": {
+      "type": "number",
+      "default": 0
+    },
+    "variance": {
+      "type": "number",
+      "description": "actual - forecast",
+      "default": 0
+    },
+    "variance_pct": {
+      "type": "number",
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "submitted",
+        "in_review",
+        "approved",
+        "revised"
+      ],
+      "default": "draft"
+    },
+    "owner": {
+      "type": "string"
+    },
+    "comments": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "plan_period",
+    "store_code",
+    "store_name",
+    "product_category",
+    "sales_forecast"
+  ]
+}

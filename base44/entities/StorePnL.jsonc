@@ -1,0 +1,95 @@
+{
+  "name": "StorePnL",
+  "type": "object",
+  "properties": {
+    "store_code": {
+      "type": "string"
+    },
+    "store_name": {
+      "type": "string"
+    },
+    "region": {
+      "type": "string",
+      "enum": [
+        "North",
+        "South",
+        "East",
+        "West",
+        "Central"
+      ],
+      "default": "Central"
+    },
+    "period": {
+      "type": "string",
+      "description": "Fiscal month e.g. 2026-07"
+    },
+    "revenue": {
+      "type": "number",
+      "description": "Net sales revenue (AED)",
+      "default": 0
+    },
+    "cogs": {
+      "type": "number",
+      "description": "Cost of goods sold (AED)",
+      "default": 0
+    },
+    "gross_margin": {
+      "type": "number",
+      "description": "Revenue - COGS",
+      "default": 0
+    },
+    "gross_margin_pct": {
+      "type": "number",
+      "description": "Gross margin percentage",
+      "default": 0
+    },
+    "labor_cost": {
+      "type": "number",
+      "default": 0
+    },
+    "warehouse_cost": {
+      "type": "number",
+      "description": "Allocated warehouse / logistics cost",
+      "default": 0
+    },
+    "operating_cost": {
+      "type": "number",
+      "description": "Other operating costs (rent, utilities, etc.)",
+      "default": 0
+    },
+    "total_opex": {
+      "type": "number",
+      "description": "Labor + warehouse + operating costs",
+      "default": 0
+    },
+    "net_margin": {
+      "type": "number",
+      "description": "Gross margin - total opex",
+      "default": 0
+    },
+    "net_margin_pct": {
+      "type": "number",
+      "description": "Net margin as % of revenue",
+      "default": 0
+    },
+    "currency": {
+      "type": "string",
+      "default": "AED"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "posted",
+        "adjusted",
+        "closed"
+      ],
+      "default": "posted"
+    }
+  },
+  "required": [
+    "store_code",
+    "store_name",
+    "period"
+  ]
+}
