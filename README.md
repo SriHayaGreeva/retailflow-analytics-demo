@@ -26,4 +26,4 @@ Create `.env.local` with `VITE_BASE44_APP_ID` and `VITE_BASE44_APP_BASE_URL` (ne
 
 ## Owner
 
-Srinivasulu Duddu — Head of Information Systems, UAE retail group, Dubai.
+
